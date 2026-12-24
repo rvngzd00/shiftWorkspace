@@ -1,0 +1,28 @@
+{
+  "name": "SHIFT WORKSHOP",
+  "phone": "+37127339911",
+  "instagram": "https://www.instagram.com/shift_workshop/",
+  "city": "Rīga",
+  "street": "Lizuma iela 1",
+  "postcode": "LV-1006",
+  "addressCandidates": [
+    "Lizuma iela 1 k-4",
+    "Lizuma iela 1 k-6"
+  ],
+  "addressStatus": "conflicting_owner_confirmation_required",
+  "mapPlaceId": "ChIJ-x2jg9vF7kYRr9ai2FpkMEk",
+  "mapEnabled": false,
+  "hoursCandidate": {
+    "mon": "09:00–17:00",
+    "tue": "09:00–17:00",
+    "wed": "09:00–17:00",
+    "thu": "09:00–17:00",
+    "fri": "09:00–17:00"
+  },
+  "hoursStatus": "single_listing_owner_confirmation_required",
+  "email": null,
+  "legalName": null,
+  "website": null,
+  "officialDomainStatus": "not_found_not_proof_of_absence",
+  "productionApproved": false
+}

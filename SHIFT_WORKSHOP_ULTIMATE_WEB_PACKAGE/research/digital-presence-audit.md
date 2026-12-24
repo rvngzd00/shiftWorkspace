@@ -1,0 +1,2 @@
+# Current digital presence
+S1 links Instagram as website; no independently verified official website found. This is a search result, not a proof of absence. Direct Instagram access failed. S1 and S3 disagree on unit; NAP cleanup is priority. Public service data scattered across bio/posts and poster. No public prices identified. Proposed solution: single multilingual service catalog, explicit quote request, real case evidence and mobile contact. Verify owner consent before any public indexing or sending leads. No analytics, traffic or revenue data available.

@@ -1,0 +1,10 @@
+{
+  "name": "shift-qa",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6"
+  }
+}

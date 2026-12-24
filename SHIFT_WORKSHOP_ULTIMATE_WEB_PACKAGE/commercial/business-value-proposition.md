@@ -1,0 +1,2 @@
+# Why buy
+A single shareable web address can organize services and help clients explain their needs before calling. LV/EN/RU improves access for local audiences; real approved case studies help demonstrate craft; a quote request can reduce repeated questions; structured content makes updates easier. Local SEO is possible after correct NAP/owner approval. All are potential benefits, not forecast metrics. Measure consented engagement and quote response after launch if owner opts in.

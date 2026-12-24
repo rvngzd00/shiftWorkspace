@@ -1,0 +1,56 @@
+{
+  "service": {
+    "id": "stable slug",
+    "enabled": "boolean",
+    "status": "draft|published",
+    "vehicleTypes": [
+      "car",
+      "motorcycle"
+    ],
+    "title": {
+      "lv": "string",
+      "en": "string",
+      "ru": "string"
+    },
+    "description": "localized object",
+    "price": "null or verified EUR record",
+    "sources": "array of IDs",
+    "ownerApproved": "boolean"
+  },
+  "project": {
+    "id": "slug",
+    "title": "localized object",
+    "description": "localized object",
+    "assetIds": "array",
+    "ownerApproved": "boolean",
+    "date": "ISO date or null"
+  },
+  "asset": {
+    "id": "slug",
+    "localPath": "string",
+    "source": "url or original",
+    "rights": "string",
+    "approved": "boolean",
+    "kind": "actual|concept|illustration"
+  },
+  "quote": {
+    "id": "uuid",
+    "vehicleType": "car|motorcycle",
+    "serviceIds": "unique allowed IDs",
+    "makeModel": "string <=100",
+    "condition": "normal|heavy|unsure",
+    "notes": "string <=1000",
+    "preferredDate": "YYYY-MM-DD or null",
+    "contact": "name + phone/email per method",
+    "locale": "lv|en|ru",
+    "consent": "boolean",
+    "status": "received|contacted|closed"
+  },
+  "contact": {
+    "phone": "E.164",
+    "address": "owner-approved string",
+    "hours": "weekday schedule or null",
+    "email": "nullable",
+    "links": "approved URLs"
+  }
+}

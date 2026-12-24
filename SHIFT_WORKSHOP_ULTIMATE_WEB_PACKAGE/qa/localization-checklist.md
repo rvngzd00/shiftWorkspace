@@ -1,0 +1,2 @@
+# Locale QA
+Compare key sets, nonempty values, service translations and disabled flags. Visit all route × language combinations. Verify page title, html lang, alt, aria, error states, form dates and labels, menu, footer, empty/error states. Switch while on a detail route and preserve service selection. Check LV diacritics and Cyrillic rendering, no clipped text at 320px, no untranslated raw keys. Owner/native copy approval required before production. No automated claim of linguistic perfection.

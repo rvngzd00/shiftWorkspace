@@ -1,0 +1,2 @@
+# Evidence-based moodboard references
+A1 monochrome wordmark and strong black negative space; A4 white workshop and geometric lights; A3 tactile interior material; Singer editorial pacing; Topaz service photography; Porsche progressive choices. Exact URLs in research/research-sources.json. Not bundled photographs or rights-cleared design assets. Use procedural light and swirl samples as educational materials only.

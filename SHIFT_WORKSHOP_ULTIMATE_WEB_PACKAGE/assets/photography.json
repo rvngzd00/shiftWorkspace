@@ -1,0 +1,564 @@
+{
+  "silver": {
+    "photographer": "@yokatan",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-silver-sports-car-Sr1OUL9X4mQ",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1708781055870-5ac2a90bbef0?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/silver-160.webp",
+        "width": 160,
+        "height": 284,
+        "bytes": 3298
+      },
+      {
+        "path": "web/public/photos/silver-640.webp",
+        "width": 640,
+        "height": 1138,
+        "bytes": 32288
+      },
+      {
+        "path": "web/public/photos/silver-1080.webp",
+        "width": 1080,
+        "height": 1920,
+        "bytes": 69236
+      },
+      {
+        "path": "web/public/photos/silver-1600.webp",
+        "width": 1600,
+        "height": 2845,
+        "bytes": 146208
+      },
+      {
+        "path": "web/public/photos/silver-2160.webp",
+        "width": 2160,
+        "height": 3840,
+        "bytes": 269612
+      }
+    ]
+  },
+  "machine": {
+    "photographer": "@vadutskevich",
+    "source": "https://unsplash.com/photos/a-man-using-a-car-B7hVEFTFUWs",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1658244500543-47f32dc51dc2?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/machine-160.webp",
+        "width": 160,
+        "height": 107,
+        "bytes": 3154
+      },
+      {
+        "path": "web/public/photos/machine-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 28014
+      },
+      {
+        "path": "web/public/photos/machine-1080.webp",
+        "width": 1080,
+        "height": 720,
+        "bytes": 55972
+      },
+      {
+        "path": "web/public/photos/machine-1600.webp",
+        "width": 1600,
+        "height": 1067,
+        "bytes": 92992
+      },
+      {
+        "path": "web/public/photos/machine-2160.webp",
+        "width": 2160,
+        "height": 1440,
+        "bytes": 127536
+      }
+    ]
+  },
+  "tail": {
+    "photographer": "@williamdaigneault",
+    "source": "https://unsplash.com/photos/a-close-up-of-the-tail-lights-of-a-car-GAF48XT3yn8",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1542328689-df6c076c1604?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/tail-160.webp",
+        "width": 160,
+        "height": 239,
+        "bytes": 2800
+      },
+      {
+        "path": "web/public/photos/tail-640.webp",
+        "width": 640,
+        "height": 957,
+        "bytes": 25732
+      },
+      {
+        "path": "web/public/photos/tail-1080.webp",
+        "width": 1080,
+        "height": 1616,
+        "bytes": 49982
+      },
+      {
+        "path": "web/public/photos/tail-1600.webp",
+        "width": 1600,
+        "height": 2393,
+        "bytes": 85966
+      },
+      {
+        "path": "web/public/photos/tail-2160.webp",
+        "width": 2160,
+        "height": 3231,
+        "bytes": 139532
+      }
+    ]
+  },
+  "wash": {
+    "photographer": "@andredantan19",
+    "source": "https://unsplash.com/photos/sports-car-washing-in-garage-pRppMPh4Zho",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/wash-240.webp",
+        "width": 240,
+        "height": 240,
+        "bytes": 11294
+      },
+      {
+        "path": "web/public/photos/wash-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 49968
+      },
+      {
+        "path": "web/public/photos/wash-960.webp",
+        "width": 960,
+        "height": 960,
+        "bytes": 176592
+      },
+      {
+        "path": "web/public/photos/wash-1536.webp",
+        "width": 1536,
+        "height": 1536,
+        "bytes": 454584
+      }
+    ]
+  },
+  "polish": {
+    "photographer": "@neelabh_raj",
+    "source": "https://unsplash.com/photos/person-holding-car-steering-wheel-rS9PBJBY5pc",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1620584899131-a5ff5f8fbb03?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/polish-240.webp",
+        "width": 240,
+        "height": 300,
+        "bytes": 7106
+      },
+      {
+        "path": "web/public/photos/polish-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 25316
+      },
+      {
+        "path": "web/public/photos/polish-960.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 68250
+      },
+      {
+        "path": "web/public/photos/polish-1536.webp",
+        "width": 1536,
+        "height": 1920,
+        "bytes": 120360
+      }
+    ]
+  },
+  "ceramic": {
+    "photographer": "@sirimo",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-gravel-road-M-ALglfZwtk",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1648631296478-6371726d7a5c?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/ceramic-240.webp",
+        "width": 240,
+        "height": 180,
+        "bytes": 16012
+      },
+      {
+        "path": "web/public/photos/ceramic-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 75124
+      },
+      {
+        "path": "web/public/photos/ceramic-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 252330
+      },
+      {
+        "path": "web/public/photos/ceramic-1536.webp",
+        "width": 1536,
+        "height": 1152,
+        "bytes": 522284
+      }
+    ]
+  },
+  "interior": {
+    "photographer": "@wallpaperbysaad",
+    "source": "https://unsplash.com/photos/a-person-cleaning-a-car-with-a-yellow-cloth-_vmBjTG5L1g",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1732357624591-f2137085659b?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/interior-240.webp",
+        "width": 240,
+        "height": 300,
+        "bytes": 7756
+      },
+      {
+        "path": "web/public/photos/interior-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 25276
+      },
+      {
+        "path": "web/public/photos/interior-960.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 73246
+      },
+      {
+        "path": "web/public/photos/interior-1536.webp",
+        "width": 1536,
+        "height": 1920,
+        "bytes": 207934
+      }
+    ]
+  },
+  "wheel": {
+    "photographer": "@zacherynielson",
+    "source": "https://unsplash.com/photos/person-cleaning-car-tire-with-brush-8k_T1EwTySs",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1708805282683-50a060eba80f?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/wheel-240.webp",
+        "width": 240,
+        "height": 320,
+        "bytes": 7068
+      },
+      {
+        "path": "web/public/photos/wheel-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 25876
+      },
+      {
+        "path": "web/public/photos/wheel-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 72026
+      },
+      {
+        "path": "web/public/photos/wheel-1536.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 132238
+      }
+    ]
+  },
+  "bike": {
+    "photographer": "@lorenzohamers",
+    "source": "https://unsplash.com/photos/a-blue-and-yellow-motorbike-9gfqgaUojuE",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1667323944451-cdc20d7d474a?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/bike-240.webp",
+        "width": 240,
+        "height": 360,
+        "bytes": 14190
+      },
+      {
+        "path": "web/public/photos/bike-480.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 52986
+      },
+      {
+        "path": "web/public/photos/bike-960.webp",
+        "width": 960,
+        "height": 1440,
+        "bytes": 152294
+      },
+      {
+        "path": "web/public/photos/bike-1536.webp",
+        "width": 1536,
+        "height": 2304,
+        "bytes": 302524
+      }
+    ]
+  },
+  "maintenance": {
+    "photographer": "@cakirchoff",
+    "source": "https://unsplash.com/photos/gray-and-black-engine-xe-e69j6-Ds",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/maintenance-240.webp",
+        "width": 240,
+        "height": 134,
+        "bytes": 6428
+      },
+      {
+        "path": "web/public/photos/maintenance-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 21934
+      },
+      {
+        "path": "web/public/photos/maintenance-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 56908
+      },
+      {
+        "path": "web/public/photos/maintenance-1536.webp",
+        "width": 1536,
+        "height": 864,
+        "bytes": 112226
+      }
+    ]
+  },
+  "inspection": {
+    "photographer": "@winstontjia",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-sports-car-08j_mdpe92w",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1665944956738-7bde2372622d?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/inspection-240.webp",
+        "width": 240,
+        "height": 360,
+        "bytes": 11608
+      },
+      {
+        "path": "web/public/photos/inspection-480.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 40374
+      },
+      {
+        "path": "web/public/photos/inspection-960.webp",
+        "width": 960,
+        "height": 1440,
+        "bytes": 112398
+      },
+      {
+        "path": "web/public/photos/inspection-1536.webp",
+        "width": 1536,
+        "height": 2304,
+        "bytes": 211530
+      }
+    ]
+  },
+  "surface": {
+    "photographer": "@komophoto",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-cars-headlights-snuxH00cBLY",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1666887512264-df0a92a2187c?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/surface-240.webp",
+        "width": 240,
+        "height": 160,
+        "bytes": 3930
+      },
+      {
+        "path": "web/public/photos/surface-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24508
+      },
+      {
+        "path": "web/public/photos/surface-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 126462
+      },
+      {
+        "path": "web/public/photos/surface-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 348108
+      }
+    ]
+  },
+  "car": {
+    "photographer": "@ahmad11222",
+    "source": "https://unsplash.com/photos/matte-black-sports-car-in-garage-a2I0FYazAdQ",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1787178605090-8532e8a6ba00?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/car-240.webp",
+        "width": 240,
+        "height": 320,
+        "bytes": 7790
+      },
+      {
+        "path": "web/public/photos/car-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 29396
+      },
+      {
+        "path": "web/public/photos/car-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 88672
+      },
+      {
+        "path": "web/public/photos/car-1536.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 166708
+      }
+    ]
+  },
+  "cloth": {
+    "photographer": "@gogonano",
+    "source": "https://unsplash.com/photos/gray-microfiber-cloth-on-a-black-car-hood-Df9XCGX9Y2U",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1761934657948-708146148588?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/cloth-240.webp",
+        "width": 240,
+        "height": 160,
+        "bytes": 5270
+      },
+      {
+        "path": "web/public/photos/cloth-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 25824
+      },
+      {
+        "path": "web/public/photos/cloth-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 108672
+      },
+      {
+        "path": "web/public/photos/cloth-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 251988
+      }
+    ]
+  },
+  "rim": {
+    "photographer": "@zacherynielson",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-car-tire-on-a-wet-surface-m5g2IFRouCs",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1708805283017-c662be2c7a44?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/rim-240.webp",
+        "width": 240,
+        "height": 320,
+        "bytes": 11064
+      },
+      {
+        "path": "web/public/photos/rim-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 48080
+      },
+      {
+        "path": "web/public/photos/rim-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 150122
+      },
+      {
+        "path": "web/public/photos/rim-1536.webp",
+        "width": 1536,
+        "height": 2049,
+        "bytes": 285924
+      }
+    ]
+  },
+  "bay": {
+    "photographer": "@ahmad11222",
+    "source": "https://unsplash.com/photos/matte-black-bmw-in-minimalist-garage-qs4COSSNwY4",
+    "license": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1787178605268-36282fb87172?w=2400&q=85",
+    "role": "Illustrative photography only",
+    "ownerApproved": false,
+    "outputs": [
+      {
+        "path": "web/public/photos/bay-240.webp",
+        "width": 240,
+        "height": 320,
+        "bytes": 6266
+      },
+      {
+        "path": "web/public/photos/bay-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 23352
+      },
+      {
+        "path": "web/public/photos/bay-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 68468
+      },
+      {
+        "path": "web/public/photos/bay-1536.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 130444
+      }
+    ]
+  }
+}

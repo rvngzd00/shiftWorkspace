@@ -1,0 +1,93 @@
+[
+  {
+    "id": "poster",
+    "source": "https://img4.autoyas.com/318/321/1191344423183216.jpg",
+    "status": "reference_only_not_downloaded",
+    "rights": "unknown; owner approval required",
+    "usage": "brand reference; not UI or proof of customer result",
+    "localPath": null
+  },
+  {
+    "id": "bmw",
+    "source": "https://img5.autoyas.com/106/857/1112490851068574.jpg",
+    "status": "reference_only_not_downloaded",
+    "rights": "unknown; owner approval required",
+    "usage": "vehicle image; plate visible, permission and redaction required",
+    "localPath": null
+  },
+  {
+    "id": "interior-case",
+    "source": "https://img5.autoyas.com/802/168/1076293038021689.jpg",
+    "status": "reference_only_not_downloaded",
+    "rights": "unknown; owner approval required",
+    "usage": "before/after collage; owner confirm date, rights and case details",
+    "localPath": null
+  },
+  {
+    "id": "simulator",
+    "source": "https://img5.autoyas.com/238/739/1032635992387394.jpg",
+    "status": "reference_only_not_downloaded",
+    "rights": "unknown; owner approval required",
+    "usage": "workshop image; use as editorial case only if approved",
+    "localPath": null
+  },
+  {
+    "id": "logo",
+    "source": "https://graph.facebook.com/108949584731916/picture?type=large",
+    "status": "reference_only_not_downloaded",
+    "rights": "unknown; owner approval required",
+    "usage": "unavailable profile endpoint; request vector",
+    "localPath": null
+  },
+  {
+    "id": "finish-clean",
+    "localPath": "assets/textures/finish-clean.webp",
+    "status": "ready",
+    "rights": "original procedural asset supplied for project",
+    "usage": "illustrative material simulation only; never actual vehicle photo",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "finish-marked",
+    "localPath": "assets/textures/finish-marked.webp",
+    "status": "ready",
+    "rights": "original procedural asset supplied for project",
+    "usage": "illustrative material simulation only; never actual vehicle photo",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "inspection-light-mask",
+    "localPath": "assets/textures/inspection-light-mask.webp",
+    "status": "ready",
+    "rights": "original procedural asset supplied for project",
+    "usage": "illustrative material simulation only; never actual vehicle photo",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "swirl-mask",
+    "localPath": "assets/textures/swirl-mask.webp",
+    "status": "ready",
+    "rights": "original procedural asset supplied for project",
+    "usage": "illustrative material simulation only; never actual vehicle photo",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "icons",
+    "localPath": "assets/icons/workshop-symbols.svg",
+    "status": "ready",
+    "rights": "original vector supplied for project",
+    "usage": "supporting UI icons"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "route": "/",
+    "key": "nav.home"
+  },
+  {
+    "route": "/services",
+    "key": "nav.services"
+  },
+  {
+    "route": "/experience",
+    "key": "nav.experience"
+  },
+  {
+    "route": "/projects",
+    "key": "nav.projects"
+  },
+  {
+    "route": "/contact",
+    "key": "nav.contact"
+  }
+]
