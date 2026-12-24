@@ -1,2 +1,0 @@
-# Brand basis
-Observed A1: white angular wordmark with arrow-like letter and spaced WORKSHOP; black background. A4: bright workshop, geometric overhead lighting, white walls; a blue/yellow simulator is a project-specific color, not established corporate palette. Keep neutral monochrome; optional warm chartreuse accent is a proposed digital design choice, not official. Do not redraw logo from memory or present a recreated mark as original. Use text wordmark until owner-provided vector is approved. No fabricated premises.

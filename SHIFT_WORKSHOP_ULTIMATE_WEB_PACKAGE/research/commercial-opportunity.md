@@ -1,2 +1,0 @@
-# Opportunity hypothesis
-Convert a social visitor into a service-aware enquiry without requiring repetitive DMs. The quote builder gathers car type and needs, not false prices. Separate detailing from routine care; owner decides intake categories. Surface education shows polishing/ceramic care without technical guarantees. Track consented quote starts, completed requests, call clicks and response time after launch; no assumed conversion uplift. Adjacent Baltic Detailing competes locally. Verify whether owner already has a site or planned redesign before offering deployment.

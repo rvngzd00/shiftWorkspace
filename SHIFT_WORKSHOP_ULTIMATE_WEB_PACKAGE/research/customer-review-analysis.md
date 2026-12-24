@@ -1,2 +1,0 @@
-# Review evidence
-S3 listing reports 5/5 from two reviews; too small a sample to derive recurring traits. A provider summary mentions praise for detailing, but no independently inspected review history. S6 is a 2023 Reddit suggestion, S7 a forum acknowledgement of wash and wax. Neither should be presented as a verified review or used as marketing copy. Hide testimonial section until owner supplies authorized review links; never use star widgets without current provenance.

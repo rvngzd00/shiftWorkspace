@@ -1,2 +1,0 @@
-# Optional protection explainer
-Ceramic coating publicly advertised. Can include a conceptual surface cross-section with substrate/paint/coating, explicitly not to scale; do not state thickness, lifetime, hydrophobic rating, hardness or warranty. No claim that ceramic prevents scratches. Poster mentions protective film and anti-rain treatment, but owner confirmation required; keep disabled. Do not add a protection module merely to increase scope. Core mandatory experiences A and B plus quote builder.

@@ -1,4 +1,0 @@
-> Historical reference. See the [18 December redesign report](../qa/REDESIGN.md) for the current implementation.
-
-# LIGHT / SURFACE / SHIFT
-A cinematic inspection-bay concept: graphite exterior, warm neutral editorial sections, white linear inspection lights. The visual hook is a controlled moving highlight that reveals surface form, not a floating car. Hero typography at left, car on right in desktop; mobile copy above scene and persistent quote CTA. Compose with exact crop-safe stage and semantic text; no text embedded in art. Alternate dark hero → off-white service index → dark inspection studio → light real case → compact contact. Use thin technical dividers, squared forms with 2–6px radii, restrained accent. Do not imply the fictional hero bay is real. Actual workshop imagery only in evidence-backed area with permission. Avoid cyberpunk neon, gradients as content, generic bento card grids and luxury-supercar exclusivity claims.

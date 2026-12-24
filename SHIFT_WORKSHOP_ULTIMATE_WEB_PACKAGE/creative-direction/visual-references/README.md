@@ -1,2 +1,0 @@
-# Composition board
-Desktop hero 1440x900: header 80, left headline 5 cols, image stage 7 cols with vehicle centered in right 58%, bottom service cue. At 390x844: header 64, headline 2–3 lines, stage 4:3, action below; keep bumper/wheels safe. Service index 2-column editorial rows on light paper, inspection studio dark, proof case light, quote panel dark. Avoid image-text collage templates. This is a layout brief, not actual screenshots.
